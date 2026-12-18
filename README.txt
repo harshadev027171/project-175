@@ -1,0 +1,1 @@
+Upload all files to the root of a public GitHub repository. Enable Pages from Settings > Pages > Deploy from a branch > main / root. Open the published HTTPS URL in Safari, then Share > Add to Home Screen. Open once online to cache files. Logs are local; export backups. The programme is a target, not a guarantee. No native iOS build included.
